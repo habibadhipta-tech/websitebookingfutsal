@@ -1,3 +1,5 @@
+const SUPABASE_URL = "https://nxcgesdhxmarvcbypcxc.supabase.co/rest/v1/";
+const SUPABASE_KEY = "sb_publishable_MBwUr1TV3zqiCBR7gT9AaQ_8rkmq_j-";
 const hargaPerJam = 100000;
 
 let bookingList = JSON.parse(localStorage.getItem("booking")) || [];
